@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R & R Hospital</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      background: #007BFF;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #0056b3;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 12px;
+    }
+    nav a:hover {
+      background: #004494;
+      border-radius: 4px;
+    }
+    section {
+      padding: 20px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      background: #007BFF;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    footer {
+      text-align: center;
+      background: #222;
+      color: #fff;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>R & R Hospital</h1>
+    <p>Quality Healthcare at Your Doorstep</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Departments</a>
+    <a href="#doctors">Doctors</a>
+    <a href="#appointment">Appointment</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to R & R Hospital</h2>
+    <p>We offer modern healthcare services with a team of experienced doctors and latest technology. Visit us today!</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>R & R Hospital is dedicated to providing excellent healthcare since 1995. Our mission is to serve with compassion and innovation.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Departments</h2>
+    <div class="services">
+      <div class="card"><h3>Cardiology</h3><p>Advanced heart care unit with 24x7 monitoring.</p></div>
+      <div class="card"><h3>Orthopedics</h3><p>Specialists in bone and joint treatments.</p></div>
+      <div class="card"><h3>Gynecology</h3><p>Women’s care with experienced specialists.</p></div>
+      <div class="card"><h3>Pediatrics</h3><p>Compassionate child care and immunizations.</p></div>
+    </div>
+  </section>
+
+  <section id="doctors">
+    <h2>Meet Our Doctors</h2>
+    <ul>
+      <li>Dr. R. Sharma - Cardiologist</li>
+      <li>Dr. Neha Verma - Gynecologist</li>
+      <li>Dr. Arjun Mehta - Orthopedic Surgeon</li>
+      <li>Dr. Simran Kaur - Pediatrician</li>
+    </ul>
+  </section>
+
+  <section id="appointment">
+    <h2>Book an Appointment</h2>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="department">Select Department:</label>
+      <select id="department" name="department">
+        <option>Cardiology</option>
+        <option>Orthopedics</option>
+        <option>Gynecology</option>
+        <option>Pediatrics</option>
+      </select>
+
+      <label for="date">Preferred Date:</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="message">Additional Message:</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> Near Rajul Town, Mangaleshwari, Jabalpur</p>
+    <p><strong>Phone:</strong> +91-9876543210</p>
+    <p><strong>Email:</strong> contact@rrhospital.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 R & R Hospital. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
